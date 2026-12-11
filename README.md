@@ -40,8 +40,7 @@ python score.py --predictions validation_predictions.csv --december-predictions 
 │   ├── metrics.csv                   # Full CV numbers across all models and splits
 │   ├── Assessment_Report.docx        # Written report
 │   └── loom_script.md                # 2:30 walkthrough script
-├── scorer_results/
-│   └── candidate_december.png        # Output from score.py
+│   
 └── validation_predictions.csv        # Final 12,000 predictions
 ```
 
