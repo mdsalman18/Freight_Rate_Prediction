@@ -9,9 +9,13 @@ __pycache__/
 *.py[cod]
 *$py.class
 .venv/
+.clean_venv/
 venv/
 env/
 .pytest_cache/
+
+# Scorer outputs
+scorer_results/
 
 # OS
 .DS_Store
