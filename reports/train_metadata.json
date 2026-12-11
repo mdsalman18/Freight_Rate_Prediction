@@ -1,0 +1,12 @@
+{
+  "adopted_model": "8_V2_NoDOM",
+  "base_pre_sep_mae": 143.919,
+  "base_confirm_mae": 98.821,
+  "adopted_pre_sep_mae": 139.489,
+  "adopted_confirm_mae": 96.057,
+  "final_train_rows": 48000,
+  "final_dropped_rows": 677,
+  "thu_vs_sun_min_pct": 1.05,
+  "thu_vs_sun_max_pct": 4.18,
+  "sep_oct_mean_bias_pct": -2.14
+}

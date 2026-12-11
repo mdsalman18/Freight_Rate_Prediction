@@ -1,0 +1,26 @@
+{
+  "train_rows": 48000,
+  "val_rows": 12000,
+  "train_weight_neg": 292,
+  "train_weight_nan": 300,
+  "val_weight_neg": 145,
+  "val_weight_nan": 165,
+  "unseen_cities": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "unseen_val_rows": 1447,
+  "corrupt_rows": 677,
+  "corrupt_pct": 1.41,
+  "corrupt_high": 340,
+  "corrupt_low": 337,
+  "corrupt_auc": 0.4971,
+  "quote_daily_sd_train": 0.2606,
+  "quote_daily_sd_val": 0.2195
+}

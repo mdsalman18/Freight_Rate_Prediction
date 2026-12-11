@@ -1,0 +1,18 @@
+# Keep datasets out of public GitHub
+data/*.csv
+
+# Model artifacts
+artifacts/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
